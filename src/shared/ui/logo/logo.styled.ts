@@ -18,13 +18,11 @@ export const LogoImage = styled.img`
 export const LogoWrapperText = styled.div``;
 
 export const LogoText = styled.p`
-  font-weight: 700;
   color: ${({ theme }) => theme.colors.text};
   font-weight: ${({ theme }) => theme.typography.fontWeight.bold};
   font-size: ${({ theme }) => theme.typography.fontSize.xxl};
 `;
 export const LogoTextSecondary = styled.p`
-  font-weight: 700;
   color: ${({ theme }) => theme.colors.textSecondary};
   font-size: ${({ theme }) => theme.typography.fontSize.xs};
   font-weight: ${({ theme }) => theme.typography.fontWeight.semiBold};

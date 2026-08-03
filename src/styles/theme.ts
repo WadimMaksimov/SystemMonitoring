@@ -25,7 +25,7 @@ export const theme = {
       lg: '18px',
       xl: '20px',
       xxl: '28px',
-      hero: '40px',
+      hero: '32px',
     },
 
     lineHeight: {
